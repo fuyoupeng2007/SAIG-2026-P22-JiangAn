@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "plan": {
+    "theme": "巴公房子",
+    "scene": "巴公",
+    "motif": "拱窗",
+    "extra": "路灯",
+    "reply": "三款都以拱窗为标志，陶红描绘红砖街景，松绿衬托夜窗灯火，杏黄九宫格让拱窗与街灯交错成趣。",
+    "A": {
+      "color": "陶红",
+      "caption": "红砖留住斜阳"
+    },
+    "B": {
+      "color": "松绿",
+      "caption": "一窗藏尽汉口夜"
+    },
+    "C": {
+      "color": "杏黄",
+      "caption": "一格拱窗一盏灯"
+    }
+  },
+  "engine": "Codex gpt-6.3-astra / high 预设",
+  "created": "2026-12-18T13:43:41",
+  "checks": [
+    {
+      "file": "A-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": "程序直绘",
+      "marks": "四角8条，位于出血外"
+    }
+  ],
+  "id": "39eec21b31632fd0",
+  "names": {
+    "A": "街角日光",
+    "B": "夜窗来信",
+    "C": "巷里拾趣"
+  },
+  "refs": [
+    [
+      "明信片",
+      "A6 双面模板，四边 3 mm，300 dpi",
+      "https://assets.ctfassets.net/d3bnr0l99nhx/5jZcppmgLnyvRuwpPI130V/c3fd76deabae3b13832d1687c736ae3c/Postcard_-_A6_-_Double_Sided.pdf"
+    ],
+    [
+      "帆布袋",
+      "袋身 380×420，印区 280×300 mm，3 mm 为项目另加的裁切余量",
+      "https://www.promostore.de/media/Standskizzen/200/Baumwolltasche-mit-lange-Henkeln-Fairtrade_Standskizze.pdf"
+    ],
+    [
+      "冰箱贴",
+      "70 mm 圆角方形软磁，四边 5 mm，圆角以工厂刀模为准",
+      "https://badgerdesign.com/wp-content/uploads/2021/09/Square-70mmx70mm.pdf"
+    ],
+    [
+      "巴公",
+      "红砖、地上三层与拱券",
+      "https://www.wuhan.gov.cn/zjwh/whly/202205/t20220524_1976148.shtml"
+    ],
+    [
+      "出血",
+      "Adobe · 裁切偏差与印刷标记",
+      "https://helpx.adobe.com/cn/illustrator/using/printers-marks-bleeds.html"
+    ],
+    [
+      "印花",
+      "Printful · 按面料工艺选择原图精度",
+      "https://help.printful.com/hc/en-us/articles/50264138559377-Is-there-a-difference-in-quality-between-150-and-300-DPI"
+    ]
+  ],
+  "illustrated": []
+}

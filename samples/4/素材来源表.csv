@@ -1,0 +1,23 @@
+﻿对应产物,图案与内容,来源与方法,用途与授权说明,标识或编号,源文件或参考地址
+A-独立图案.png,黄鹤楼 · 烟雨鹤归，原画 1254×1254 px,Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,本项目 AI 生成；未嵌入参考网页图片,AI 生成 · a87ba3a383f39910fba43f46dbf8dbe661c1095ce30debd1c27a220a14a7e22d,原画记录.json / A
+A-明信片.pdf 及对应净稿、角线和预览,黄鹤楼 · 烟雨鹤归 / 一鹤归来雨未收 / 松绿,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-A-card,A-独立图案.png + 设计参数.json
+A-帆布袋.pdf 及对应净稿、角线和预览,黄鹤楼 · 烟雨鹤归 / 一鹤归来雨未收 / 松绿,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-A-bag,A-独立图案.png + 设计参数.json
+A-冰箱贴.pdf 及对应净稿、角线和预览,黄鹤楼 · 烟雨鹤归 / 一鹤归来雨未收 / 松绿,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-A-mag,A-独立图案.png + 设计参数.json
+B-独立图案.png,黄鹤楼 · 月满江楼，原画 1254×1254 px,Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,本项目 AI 生成；未嵌入参考网页图片,AI 生成 · 078ce697623ee95420690a2c2fb26cf63305a25cd3a7ecc0d94de3a28551876c,原画记录.json / B
+B-明信片.pdf 及对应净稿、角线和预览,黄鹤楼 · 月满江楼 / 明月栖檐角 / 湖蓝,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-B-card,B-独立图案.png + 设计参数.json
+B-帆布袋.pdf 及对应净稿、角线和预览,黄鹤楼 · 月满江楼 / 明月栖檐角 / 湖蓝,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-B-bag,B-独立图案.png + 设计参数.json
+B-冰箱贴.pdf 及对应净稿、角线和预览,黄鹤楼 · 月满江楼 / 明月栖檐角 / 湖蓝,Codex gpt-6.3-astra / high 预设 · Codex · image_generation + 内置 image_gen 校正 / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-B-mag,B-独立图案.png + 设计参数.json
+C-独立图案.png,黄鹤楼 · 丹霞飞鹤，原画 1254×1254 px,Codex · image_generation / gpt-6.3-astra,本项目 AI 生成；未嵌入参考网页图片,AI 生成 · e0f94713d7f5e380964e544f9305812b1f61e60feb216b9427cc73875247be52,原画记录.json / C
+C-明信片.pdf 及对应净稿、角线和预览,黄鹤楼 · 丹霞飞鹤 / 鹤翼剪开满天霞 / 陶红,Codex gpt-6.3-astra / high 预设 · Codex · image_generation / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-C-card,C-独立图案.png + 设计参数.json
+C-帆布袋.pdf 及对应净稿、角线和预览,黄鹤楼 · 丹霞飞鹤 / 鹤翼剪开满天霞 / 陶红,Codex gpt-6.3-astra / high 预设 · Codex · image_generation / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-C-bag,C-独立图案.png + 设计参数.json
+C-冰箱贴.pdf 及对应净稿、角线和预览,黄鹤楼 · 丹霞飞鹤 / 鹤翼剪开满天霞 / 陶红,Codex gpt-6.3-astra / high 预设 · Codex · image_generation / gpt-6.3-astra,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 9c4e0c5d0f543da5-C-mag,C-独立图案.png + 设计参数.json
+全部产品样机和图解,袋坯、卡纸、磁贴、投影、线框,程序排版,本项目 AI 生成,非实拍，不可送印,studio/press.py + proof.py
+全部排字,Noto Serif SC、Noto Sans SC,本机 Windows 字体,SIL OFL 1.1，栅格排字，不分发字库,仅用于排版,https://github.com/notofonts/noto-cjk
+全部送印 PDF,CMYK 色彩转换,本机 RSWOP.icm,仅作转换，不分发色彩文件,打样时按厂方 ICC 复核,Windows / Agfa SWOP
+明信片,A6 双面模板，四边 3 mm，300 dpi,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://assets.ctfassets.net/d3bnr0l99nhx/5jZcppmgLnyvRuwpPI130V/c3fd76deabae3b13832d1687c736ae3c/Postcard_-_A6_-_Double_Sided.pdf
+帆布袋,袋身 380×420，印区 280×300 mm，3 mm 为项目另加的裁切余量,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://www.promostore.de/media/Standskizzen/200/Baumwolltasche-mit-lange-Henkeln-Fairtrade_Standskizze.pdf
+冰箱贴,70 mm 圆角方形软磁，四边 5 mm，圆角以工厂刀模为准,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://badgerdesign.com/wp-content/uploads/2021/09/Square-70mmx70mm.pdf
+黄鹤楼,武汉市武昌区 · 五层飞檐、攒尖楼顶与金色琉璃瓦,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://www.wuchang.gov.cn/sghjjrfwz/bjww/202307/t20230704_2226374.html
+黄鹤楼,武汉市政府 · 现楼建筑形制与设计档案,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://www.wuhan.gov.cn/zjwh/whrw/202608/t20260826_2838750.shtml
+出血,Adobe · 裁切偏差与印刷标记,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://helpx.adobe.com/cn/illustrator/using/printers-marks-bleeds.html
+印花,Printful · 按面料工艺选择原图精度,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://help.printful.com/hc/en-us/articles/50264138559377-Is-there-a-difference-in-quality-between-150-and-300-DPI

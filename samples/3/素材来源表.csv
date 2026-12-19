@@ -1,0 +1,22 @@
+﻿对应产物,图案与内容,来源与方法,用途与授权说明,标识或编号,源文件或参考地址
+A-独立图案.png,咸安坊 / 月门 / 月门 / 街角日光,项目原创几何绘图程序,AI 生成图形，独立方形稿,AI 生成 · 4426fdae5ae7b39e-A,studio/art.py
+A-明信片.pdf 及对应净稿、角线和预览,咸安坊 · 街角日光 / 穿过月门逛老巷 / 松绿,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-A-card,A-独立图案.png + 设计参数.json
+A-帆布袋.pdf 及对应净稿、角线和预览,咸安坊 · 街角日光 / 穿过月门逛老巷 / 松绿,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-A-bag,A-独立图案.png + 设计参数.json
+A-冰箱贴.pdf 及对应净稿、角线和预览,咸安坊 · 街角日光 / 穿过月门逛老巷 / 松绿,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-A-mag,A-独立图案.png + 设计参数.json
+B-独立图案.png,咸安坊 / 月门 / 月门 / 夜窗来信,项目原创几何绘图程序,AI 生成图形，独立方形稿,AI 生成 · 4426fdae5ae7b39e-B,studio/art.py
+B-明信片.pdf 及对应净稿、角线和预览,咸安坊 · 夜窗来信 / 一窗夜色半轮月 / 紫藤,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-B-card,B-独立图案.png + 设计参数.json
+B-帆布袋.pdf 及对应净稿、角线和预览,咸安坊 · 夜窗来信 / 一窗夜色半轮月 / 紫藤,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-B-bag,B-独立图案.png + 设计参数.json
+B-冰箱贴.pdf 及对应净稿、角线和预览,咸安坊 · 夜窗来信 / 一窗夜色半轮月 / 紫藤,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-B-mag,B-独立图案.png + 设计参数.json
+C-独立图案.png,咸安坊 / 月门 / 月门 / 巷里拾趣,项目原创几何绘图程序,AI 生成图形，独立方形稿,AI 生成 · 4426fdae5ae7b39e-C,studio/art.py
+C-明信片.pdf 及对应净稿、角线和预览,咸安坊 · 巷里拾趣 / 咖啡香里慢慢逛 / 莓粉,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-C-card,C-独立图案.png + 设计参数.json
+C-帆布袋.pdf 及对应净稿、角线和预览,咸安坊 · 巷里拾趣 / 咖啡香里慢慢逛 / 莓粉,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-C-bag,C-独立图案.png + 设计参数.json
+C-冰箱贴.pdf 及对应净稿、角线和预览,咸安坊 · 巷里拾趣 / 咖啡香里慢慢逛 / 莓粉,Codex gpt-6.3-astra / high 预设 · 项目原创几何绘图程序,AI 生成主画与本机排版，不使用网页图片,AI 生成 · 4426fdae5ae7b39e-C-mag,C-独立图案.png + 设计参数.json
+全部产品样机和图解,袋坯、卡纸、磁贴、投影、线框,程序排版,本项目 AI 生成,非实拍，不可送印,studio/press.py + proof.py
+全部排字,Noto Serif SC、Noto Sans SC,本机 Windows 字体,SIL OFL 1.1，栅格排字，不分发字库,仅用于排版,https://github.com/notofonts/noto-cjk
+全部送印 PDF,CMYK 色彩转换,本机 RSWOP.icm,仅作转换，不分发色彩文件,打样时按厂方 ICC 复核,Windows / Agfa SWOP
+明信片,A6 双面模板，四边 3 mm，300 dpi,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://assets.ctfassets.net/d3bnr0l99nhx/5jZcppmgLnyvRuwpPI130V/c3fd76deabae3b13832d1687c736ae3c/Postcard_-_A6_-_Double_Sided.pdf
+帆布袋,袋身 380×420，印区 280×300 mm，3 mm 为项目另加的裁切余量,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://www.promostore.de/media/Standskizzen/200/Baumwolltasche-mit-lange-Henkeln-Fairtrade_Standskizze.pdf
+冰箱贴,70 mm 圆角方形软磁，四边 5 mm，圆角以工厂刀模为准,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://badgerdesign.com/wp-content/uploads/2021/09/Square-70mmx70mm.pdf
+月门,咸安坊月亮门、巴公房子转角,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://www.wuhan.gov.cn/sy/whyw/202606/t20260612_2776504.shtml
+出血,Adobe · 裁切偏差与印刷标记,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://helpx.adobe.com/cn/illustrator/using/printers-marks-bleeds.html
+印花,Printful · 按面料工艺选择原图精度,公开规格与文字核对,仅作参考，未使用网站图片与排版图层,建筑为意象插画，非测绘图,https://help.printful.com/hc/en-us/articles/50264138559377-Is-there-a-difference-in-quality-between-150-and-300-DPI

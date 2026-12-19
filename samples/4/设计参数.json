@@ -1,0 +1,244 @@
+{
+  "version": 2,
+  "plan": {
+    "theme": "黄鹤楼",
+    "scene": "黄鹤楼",
+    "motif": "白鹤",
+    "extra": "飞檐",
+    "reply": "三款均以武汉武昌蛇山上的黄鹤楼为主体，保留五层楼身与飞檐。主推水墨款，题「一鹤归来雨未收」，另两款分别呈现金月夜色与朱砂剪纸之美。",
+    "action": "设计",
+    "redraw": "",
+    "A": {
+      "color": "松绿",
+      "caption": "一鹤归来雨未收",
+      "name": "烟雨鹤归",
+      "brief": "沿用水墨浅绛原稿，黄鹤楼五层楼身完整居中，金瓦飞檐层层舒展，白鹤穿过朦胧烟雨，蛇山草木以淡墨晕染。松绿色版面搭配米白留白，画面无字。"
+    },
+    "B": {
+      "color": "湖蓝",
+      "caption": "明月栖檐角",
+      "name": "月满江楼",
+      "brief": "沿用青绿夜景原稿，黄鹤楼五层楼身完整居中，金色圆月映衬层叠飞檐，白鹤掠过月光，湖蓝夜色与青绿山影相融。湖蓝色版面呼应夜景，画面无字。"
+    },
+    "C": {
+      "color": "陶红",
+      "caption": "鹤翼剪开满天霞",
+      "name": "丹霞飞鹤",
+      "brief": "沿用朱砂剪纸原稿，以黄鹤楼完整五层楼身为团花中心，飞檐向两侧舒展，白鹤与祥云环绕楼阁，朱砂红与镂空留白形成鲜明层次。陶红色版面衬托民俗韵味，画面无字。"
+    },
+    "run": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "seconds": 21.0,
+      "receipt": "aed031493fd26751"
+    }
+  },
+  "engine": "Codex gpt-6.3-astra / high 预设",
+  "created": "2026-12-18T13:43:56",
+  "checks": [
+    {
+      "file": "A-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 335.0,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 2011.76,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": 155.2,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "A-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": 623.88,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 335.0,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 2011.76,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": 155.2,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "B-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": 623.88,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-明信片.pdf",
+      "page": 1,
+      "kind": "card",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 335.0,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-明信片.pdf",
+      "page": 2,
+      "kind": "back",
+      "trim": "148 × 105",
+      "full": "154 × 111",
+      "bleed": 3,
+      "px": "1819 × 1312",
+      "dpi": 300.02,
+      "color": "DeviceCMYK",
+      "native": 2011.76,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-帆布袋.pdf",
+      "page": 1,
+      "kind": "bag",
+      "trim": "280 × 300",
+      "full": "286 × 306",
+      "bleed": 3,
+      "px": "3378 × 3615",
+      "dpi": 300.0,
+      "color": "DeviceCMYK",
+      "native": 155.2,
+      "marks": "四角8条，位于出血外"
+    },
+    {
+      "file": "C-冰箱贴.pdf",
+      "page": 1,
+      "kind": "mag",
+      "trim": "70 × 70",
+      "full": "80 × 80",
+      "bleed": 5,
+      "px": "945 × 945",
+      "dpi": 300.04,
+      "color": "DeviceCMYK",
+      "native": 623.88,
+      "marks": "四角8条，位于出血外"
+    }
+  ],
+  "id": "9c4e0c5d0f543da5",
+  "names": {
+    "A": "烟雨鹤归",
+    "B": "月满江楼",
+    "C": "丹霞飞鹤"
+  },
+  "refs": [
+    [
+      "明信片",
+      "A6 双面模板，四边 3 mm，300 dpi",
+      "https://assets.ctfassets.net/d3bnr0l99nhx/5jZcppmgLnyvRuwpPI130V/c3fd76deabae3b13832d1687c736ae3c/Postcard_-_A6_-_Double_Sided.pdf"
+    ],
+    [
+      "帆布袋",
+      "袋身 380×420，印区 280×300 mm，3 mm 为项目另加的裁切余量",
+      "https://www.promostore.de/media/Standskizzen/200/Baumwolltasche-mit-lange-Henkeln-Fairtrade_Standskizze.pdf"
+    ],
+    [
+      "冰箱贴",
+      "70 mm 圆角方形软磁，四边 5 mm，圆角以工厂刀模为准",
+      "https://badgerdesign.com/wp-content/uploads/2021/09/Square-70mmx70mm.pdf"
+    ],
+    [
+      "黄鹤楼",
+      "武汉市武昌区 · 五层飞檐、攒尖楼顶与金色琉璃瓦",
+      "https://www.wuchang.gov.cn/sghjjrfwz/bjww/202307/t20230704_2226374.html"
+    ],
+    [
+      "黄鹤楼",
+      "武汉市政府 · 现楼建筑形制与设计档案",
+      "https://www.wuhan.gov.cn/zjwh/whrw/202608/t20260826_2838750.shtml"
+    ],
+    [
+      "出血",
+      "Adobe · 裁切偏差与印刷标记",
+      "https://helpx.adobe.com/cn/illustrator/using/printers-marks-bleeds.html"
+    ],
+    [
+      "印花",
+      "Printful · 按面料工艺选择原图精度",
+      "https://help.printful.com/hc/en-us/articles/50264138559377-Is-there-a-difference-in-quality-between-150-and-300-DPI"
+    ]
+  ],
+  "illustrated": [
+    "A",
+    "B",
+    "C"
+  ]
+}
