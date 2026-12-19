@@ -1,0 +1,5 @@
+# 本机完成回归测试的桌面运行版本，建议使用 Windows x64 与 Python 3.14。
+Pillow==12.3.0
+PyMuPDF==2.1
+numpy==2.5.1
+onnxruntime==1.31.1

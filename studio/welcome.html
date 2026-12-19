@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>江岸寄物 · 打开设计室</title><link rel="icon" href="data:,">
+<style>
+body{background:#f6f5ee;margin:0;display:grid;place-items:center;height:100svh;font:16px/1.7 "Microsoft YaHei",sans-serif;color:#193e35}main{border:1px solid #d6ded4;border-radius:18px;background:#fffefa;padding:26px 32px;width:min(75vw,460px)}h1{font:700 26px "Noto Serif SC",serif;margin:6px 0 15px}p{margin:0;color:#58665e;font-size:14px}.mark{background:#a43e29;color:white;padding:8px 10px;border-radius:6px;display:inline-block;font:700 17px serif;margin-bottom:10px}
+</style>
+<main><span class="mark">寄</span><h1>江岸寄物</h1><p id="msg" role="status">正在打开你的设计室…</p></main>
+<script>
+(async()=>{
+ const msg=document.getElementById('msg')
+ const token=new URLSearchParams(location.hash.slice(1)).get('join')
+ history.replaceState(null,'',location.pathname+location.search)
+ if(!token){msg.textContent='请用邀请人发来的完整链接打开设计室。';return}
+ try{
+   const response=await fetch('/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({invite:token})})
+   const obj=await response.json()
+   if(!response.ok||!obj.ok){msg.textContent=obj.error||'邀请链接已失效。';return}
+   location.replace('/'+location.search)
+ }catch{msg.textContent='暂时连不上设计室。请稍后重新打开邀请链接。'}
+})()
+</script></html>

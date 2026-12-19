@@ -1,0 +1,15 @@
+{
+  "generator": "Codex · image_generation + 内置 image_gen 校正",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "prompt": "请绘制单张原创横平竖直、正方形 2560 × 2560 的博物馆文创独幅插画，主题《月满黄鹤楼》。用于武汉文创，观者第一眼必须认出武昌蛇山上真实的黄鹤楼。全图无文字、无印章、无海报边框、无水印、无排版、无拼图、无产品，直接画画。\n画面在深邃靛蓝和清透湖蓝的月夜，一轮极大、平整、米金色的圆月位于主楼正后方偏右，主楼居中稍偏左，华丽的金黄色屋檐与红柱在月光下有明暗层次，檐下灯火温暖。主楼从雾气缭绕的蛇山高地升起，近处用错落的墨蓝松影和几缕细线勾勒的湖蓝祥云围合画面，远处见宁静的一线长江，精细涟漪，月光映水。不出现船只和其他建筑。风格是东方矿物色青绿山水结合精工细腻的现代套色木版画，柔细颗粒与精致的金线，蓝绿渐变，印刷质感高级。一个白鹤剪影掠过月轮右边缘，留有呼吸，主楼轮廓清晰。所有重要内容距画布边缘超过12%，满幅延伸到四边。\n楼体结构要准确！武汉黄鹤楼的特点是恰好五层红柱楼身，恰好五道飞檐，含顶部攒尖大屋顶仔细数依次一、二、三、四、五，绝不画第六层。下宽上窄，楼身宽阔舒展，五层间都可见露台护栏和红柱，平面为四边套八边，每道金黄琉璃瓦屋檐的多个檐角外挑上翘，最顶只有一枚铜宝珠，不是细长佛塔，不是日式建筑。由低位偏正面的三分之四视角看整座楼，楼高占全画约68%，左右翘角与尖顶完整不裁切。楼顶匾额仅为深色留空，不生成任何文字。\n",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "sha256": "078ce697623ee95420690a2c2fb26cf63305a25cd3a7ecc0d94de3a28551876c",
+  "elapsed": 105.6,
+  "originalHash": "18e769de785e3f0da232f0d56c6438153d694dbc7262a4a84fb743ceca3f5a60",
+  "editPrompt": "Image 1 is the edit target, a night view of Wuhan's Yellow Crane Tower. Image 2 shows the CORRECT FIVE-STOREY building and plaque as structural reference only. Correct the building of image 1 so that the tower has exactly FIVE distinct floors. At present the blue image has only four gold horizontal roof lines. INSERT ONE additional intermediate floor with a new gold upturned roof and red columns between the current lowest and next-lowest floor. The lower floor moves down into the foreground, the top stays exactly where it is. Use the reference building in image 2 with its actual five levels. Make it slightly taller by using some of the empty space below. Verify there is 1 pointed roof and FOUR further wide horizontal roofs underneath it, five visible gold rooflines and five open balconies in total. On the small black plaque immediately below the highest roof write the same three gold characters as image 2 (visual order left to right 樓 鶴 黃, traditional right-to-left inscription). No other text or calligraphy. Keep the luminous huge full moon, white crane, cyan blue and warm gold, celadon clouds, woodblock texture, night light and rich Chinese architecture of the first image. Produce a single square night illustration only, no layout or other text.\n",
+  "review": "逐图核对五道飞檐、攒尖屋顶及舒展的翘角。艺术化表现，非实测复原。"
+}

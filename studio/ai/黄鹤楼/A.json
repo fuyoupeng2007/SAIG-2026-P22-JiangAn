@@ -1,0 +1,15 @@
+{
+  "generator": "Codex · image_generation + 内置 image_gen 校正",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "prompt": "主题为武汉武昌蛇山黄鹤楼。原创博物馆级文创母图 A《烟雨鹤归》。画成完整的正方形 2560 × 2560 高清单幅作品，无文字、无书法题字、无海报边框、无印章、无水印、无拼图、无产品、无人像。\n核心是中国武汉真实的现代黄鹤楼外观，精确识别，清楚可数的五层楼身、恰好五道横向大屋檐（从最顶的攒尖顶飞檐到底层共五道，严禁多出一层），每层都有宽展上翘的角、折角外廊、朱红柱、深色窗棂、金黄琉璃瓦，四边套八边、从下至上逐层微收，顶上铜宝珠，底层宽厚，顶层匾额只留深色空扁。绝不能变成窄佛塔、寺庙、日式城堡或雷峰塔。黄鹤楼是绝对主角，画面约正中稍偏右，以略仰视三分之四视角从脚下白雾中完整升起，宝顶距上约14%，楼高占全画65%，檐角全在中央68%宽内。楼前左下有一只体态优雅、颈部伸展的白鹤斜飞，黑色扇形飞羽和朱顶，绝不能遮挡主楼。前景松枝从左下角斜入，远山和长江留白空灵，点一个小小的淡朱色日轮。层叠烟云，细密的界画线条、凝练清新的中国写意水墨和浅绛设色，宣纸本色，细腻干笔皴擦与大气氤氲的湿墨结合，画面自成一幅传世山水小品。配色以黑白墨阶为主，保留楼檐鎏金与朱柱少量暖色点睛。四边自然延伸，不要加任何字。\n",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "sha256": "a87ba3a383f39910fba43f46dbf8dbe661c1095ce30debd1c27a220a14a7e22d",
+  "elapsed": 89.2,
+  "originalHash": "545b11a18fca47bb3229021704a9c61e4ddf73f7c3154d340fbc5ae4b7774118",
+  "editPrompt": "Edit only the small vacant dark plaque in the uppermost story of this original Chinese ink painting of Wuhan's Yellow Crane Tower, between the red pillars immediately below the highest roof. On that dark plaque typeset exactly three clear gold Chinese characters in a single horizontal line, from the left edge to the right edge: 黄鹤楼 . In order 黄 then 鹤 then 楼. Characters must align to the perspective of the existing plaque. Keep the small gold edge of the plaque. No other text. Preserve the square composition, all five levels and winged roofs of the pavilion, the crane and the palette and all details outside the plaque unchanged. Render a high-resolution square reproduction suitable for print, preferably 2560x2560 or higher. Do not add frames or captions.\n",
+  "review": "逐图核对五道飞檐、攒尖屋顶及舒展的翘角。艺术化表现，非实测复原。"
+}

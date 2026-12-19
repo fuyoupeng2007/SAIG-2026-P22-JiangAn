@@ -1,0 +1,38 @@
+{
+  "profiles": {
+    "local-chat": {
+      "enabled": false,
+      "approved": false,
+      "cost": "local_free",
+      "kind": "chat",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "CHANGE_ME",
+      "key_env": "",
+      "format": "json_object",
+      "timeout": 120
+    },
+    "local-image": {
+      "enabled": false,
+      "approved": false,
+      "cost": "local_free",
+      "kind": "image",
+      "base_url": "http://127.0.0.1:8787/v1",
+      "model": "CHANGE_ME",
+      "key_env": "",
+      "format": "b64_json",
+      "size": "1024x1024",
+      "timeout": 360
+    },
+    "included-chat": {
+      "enabled": false,
+      "approved": false,
+      "cost": "included",
+      "kind": "chat",
+      "base_url": "https://provider.invalid/v1",
+      "model": "CHANGE_ME",
+      "key_env": "JIANGAN_CHAT_KEY",
+      "format": "json_schema",
+      "timeout": 150
+    }
+  }
+}
